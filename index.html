@@ -226,17 +226,44 @@
       <p>Live views that stay current on their own schedule.</p>
     </div>
     <div class="grid dash-grid">
-      <article class="card dash status-live">
-        <span class="pill live">Daily &middot; ~7:59am</span>
-        <h3>Gil&rsquo;s Muse Dash</h3>
+      <article class="card dash expandable status-live">
+        <button class="dash-toggle" type="button" aria-expanded="false" aria-controls="muse-dash-items">
+          <span class="pill live">Daily &middot; ~7:59am</span>
+          <h3>Gil&rsquo;s Muse Dash</h3>
+          <span class="toggle-hint">Tap to view items <span class="chevron" aria-hidden="true">&#9662;</span></span>
+        </button>
         <p>Scheduled tasks and watches, reminders and goals, and open threads from memory and recent chats &mdash; up to 10 items, nearest dates first.</p>
         <p class="meta">Refreshes every morning. No message sent.</p>
+        <div class="dash-items" id="muse-dash-items" hidden>
+          <ul>
+            <li class="needs-you"><strong>Personal finance app &mdash; needs your decision</strong><span>Approve, request changes, or park it. Built and delivered 3 Dec.</span></li>
+            <li><strong>NDIS podcast Episode 4 &mdash; due Tue 8 Dec</strong><span>Weekly episode lands Tuesday morning, around 8am.</span></li>
+            <li><strong>Cleared Phase 3 &mdash; reminders, next</strong><span>Phases 0&ndash;2 are live; reminders are the next build.</span></li>
+            <li><strong>Exploring places together &mdash; next outing</strong><span>Family-friendly outings about every other weekend.</span></li>
+            <li><strong>Career move / CPA &mdash; watching</strong><span>Public sector or commercial construction roles; CPA in progress.</span></li>
+            <li><strong>Holiday after New Year &mdash; watching</strong><span>Trip with Amanda and the baby, re-planned for after New Year.</span></li>
+            <li class="done-item"><strong>GitHub connection &mdash; done</strong><span>Connected as gilbertifeolu; this site is live.</span></li>
+          </ul>
+          <p class="dash-note">Full version lives in the Muse app and refreshes every morning.</p>
+        </div>
       </article>
-      <article class="card dash status-live">
-        <span class="pill live">Hourly</span>
-        <h3>Awaiting Your Action</h3>
+      <article class="card dash expandable status-awaiting">
+        <button class="dash-toggle" type="button" aria-expanded="false" aria-controls="awaiting-items">
+          <span class="pill awaiting">Hourly &middot; 1 needs you</span>
+          <h3>Awaiting Your Action</h3>
+          <span class="toggle-hint">Tap to view items <span class="chevron" aria-hidden="true">&#9662;</span></span>
+        </button>
         <p>Everything needing a decision, with tappable choices, park and reopen, and add-your-own.</p>
         <p class="meta">Refreshes every hour. Finance app decision, GitHub and Grow UP approvals live here.</p>
+        <div class="dash-items" id="awaiting-items" hidden>
+          <ul>
+            <li class="needs-you"><strong>Personal finance app &mdash; needs your decision</strong><span>Approve, request changes, or park it. Built and delivered 3 Dec; still open as of 6 Dec evening.</span></li>
+            <li><strong>Grow UP social posts &mdash; approval before posting</strong><span>Posts are handed over at 11am and 6pm; nothing goes out without your say-so.</span></li>
+            <li><strong>Podcast Episode 4 &mdash; no action yet</strong><span>Due Tue 8 Dec, around 8am. Nothing to approve until it lands.</span></li>
+            <li class="done-item"><strong>GitHub connection &mdash; done</strong><span>Connected as gilbertifeolu; this site is live at gilbertifeolu.github.io/GilsWorkspace.</span></li>
+          </ul>
+          <p class="dash-note">The full interactive version &mdash; with tappable choices, park / reopen and add-your-own &mdash; lives in the Muse app and refreshes hourly. This list is a snapshot, refreshed twice daily with this site.</p>
+        </div>
       </article>
       <article class="card dash status-progress">
         <span class="pill in-progress">Twice daily</span>
@@ -261,6 +288,18 @@ document.querySelectorAll('.tab').forEach(function (btn) {
     document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('active'); });
     btn.classList.add('active'); btn.setAttribute('aria-selected', 'true');
     document.getElementById(btn.dataset.tab).classList.add('active');
+  });
+});
+document.querySelectorAll('.dash-toggle').forEach(function (btn) {
+  btn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    var card = btn.closest('.card');
+    var items = document.getElementById(btn.getAttribute('aria-controls'));
+    var open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    card.classList.toggle('expanded', !open);
+    items.hidden = open;
+    btn.querySelector('.toggle-hint').firstChild.textContent = open ? 'Tap to view items ' : 'Tap to hide items ';
   });
 });
 </script>
