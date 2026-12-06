@@ -10,6 +10,13 @@
 <header>
   <h1>Gil's Workspace</h1>
   <p class="tagline">A clean overview of projects, podcasts, goals and files — all in one place.</p>
+  <div class="stats">
+    <div class="stat"><strong>5</strong><span>goals in progress</span></div>
+    <div class="stat"><strong>3</strong><span>podcast episodes</span></div>
+    <div class="stat"><strong>2</strong><span>files to download</span></div>
+    <div class="stat"><strong>8</strong><span>projects</span></div>
+    <div class="stat"><strong>Tue 8 Dec</strong><span>next episode due</span></div>
+  </div>
 </header>
 
 <nav class="tabs" role="tablist" aria-label="Workspace sections">
@@ -22,67 +29,217 @@
 </nav>
 
 <main>
+  <!-- ============ GOALS ============ -->
   <section id="goals" class="panel active">
-    <h2>Goals</h2>
-    <p>Things in progress, with a clear next step for each.</p>
-    <ul>
-      <li><strong>Exploring places together</strong> — family-friendly outings around Melbourne, about every other weekend.</li>
-      <li><strong>NDIS Australia podcast</strong> — a weekly series, pitched for people who already work in the NDIS. A new episode lands on Tuesday mornings.</li>
-      <li><strong>Personal finance app</strong> — a standalone app for net worth, safe-to-spend and bills, awaiting a commissioning decision.</li>
-      <li><strong>GitHub connection</strong> — Muse connected to GitHub, with repository access verified.</li>
-      <li><strong>Awaiting-your-action dashboard</strong> — one place listing everything that needs a decision.</li>
-    </ul>
+    <div class="panel-head">
+      <h2>Goals</h2>
+      <p>Five things in motion, each with a clear next step.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <span class="pill in-progress">In progress</span>
+        <h3>Exploring places together</h3>
+        <p>Family-friendly outings around Melbourne with Amanda and the kids, about every other weekend.</p>
+        <p class="next"><strong>Next:</strong> plan the next fortnightly outing.</p>
+      </article>
+      <article class="card">
+        <span class="pill in-progress">In progress</span>
+        <h3>NDIS Australia podcast</h3>
+        <p>A weekly series pitched for people who already work in the NDIS. A new episode lands on Tuesday mornings.</p>
+        <p class="next"><strong>Next:</strong> Episode 4, Tue 8 Dec 2026.</p>
+      </article>
+      <article class="card">
+        <span class="pill awaiting">Awaiting decision</span>
+        <h3>Personal finance app</h3>
+        <p>Standalone app for net worth, safe-to-spend and bills. Built and delivered, waiting to be commissioned.</p>
+        <p class="next"><strong>Next:</strong> approve, request changes, or park it.</p>
+      </article>
+      <article class="card">
+        <span class="pill done">Done</span>
+        <h3>GitHub connection</h3>
+        <p>Muse connected to GitHub under gilbertifeolu, with the app installed on GilsWorkspace and this site pushed and live.</p>
+        <p class="next"><strong>Next:</strong> nothing — this site is the proof.</p>
+      </article>
+      <article class="card">
+        <span class="pill live">Live</span>
+        <h3>Awaiting-your-action dashboard</h3>
+        <p>One place listing everything that needs a decision, with park and reopen options.</p>
+        <p class="next"><strong>Next:</strong> refreshed hourly — nothing to do unless something new lands.</p>
+      </article>
+    </div>
   </section>
 
+  <!-- ============ PODCASTS ============ -->
   <section id="podcasts" class="panel">
-    <h2>Podcasts</h2>
-    <p>NDIS Australia — a private weekly series. Nothing is published without an explicit go-ahead.</p>
-    <ul>
-      <li><strong>Episode 1 — 1 Dec 2026:</strong> What Actually Makes a Support Reasonable and Necessary?</li>
-      <li><strong>Episode 2 — 2 Dec 2026:</strong> Supported Independent Living: What SIL Funding Really Pays For</li>
-      <li><strong>Episode 3 — 5 Dec 2026:</strong> Funding Periods: What Happens When the Money Runs Out First</li>
-      <li><strong>Episode 4 — due Tue 8 Dec 2026:</strong> next episode in the weekly Tuesday series.</li>
-    </ul>
+    <div class="panel-head">
+      <h2>Podcasts</h2>
+      <p>NDIS Australia — a private weekly series. Nothing is published without an explicit go-ahead.</p>
+    </div>
+    <div class="banner">
+      <div>
+        <span class="pill in-progress">Next up</span>
+        <h3>Episode 4 — Tue 8 Dec 2026</h3>
+        <p>Hosts Awelewa and Alex, pitched for NDIS workers. Lands Tuesday morning, around 8am.</p>
+      </div>
+      <div class="banner-count"><strong>3</strong><span>episodes so far</span></div>
+    </div>
+    <div class="grid">
+      <article class="card ep">
+        <span class="pill private">Private</span>
+        <span class="ep-num">Episode 1</span>
+        <h3>What Actually Makes a Support Reasonable and Necessary?</h3>
+        <p class="meta">1 Dec 2026 · 4m 58s</p>
+        <p class="file">Audio: what-actually-makes-a-support-reasonable-and-necessary-2026-12-01.mp3</p>
+      </article>
+      <article class="card ep">
+        <span class="pill private">Private</span>
+        <span class="ep-num">Episode 2</span>
+        <h3>Supported Independent Living: What SIL Funding Really Pays For</h3>
+        <p class="meta">2 Dec 2026 · 5m 54s</p>
+        <p class="file">Audio: supported-independent-living-what-sil-funding-really-pays-for-2026-12-01.mp3</p>
+      </article>
+      <article class="card ep">
+        <span class="pill private">Private</span>
+        <span class="ep-num">Episode 3</span>
+        <h3>Funding Periods: What Happens When the Money Runs Out First</h3>
+        <p class="meta">5 Dec 2026 · 5m 47s</p>
+        <p class="file">Audio: funding-periods-what-happens-when-the-money-runs-out-first-2026-12-04.mp3</p>
+      </article>
+    </div>
+    <p class="note">Episode audio is listed by name here and kept private — it is not published on this site.</p>
   </section>
 
+  <!-- ============ FILES ============ -->
   <section id="files" class="panel">
-    <h2>Your Files</h2>
-    <p>Documents and itineraries produced along the way.</p>
-    <ul>
-      <li>Half Moon Bay itinerary — Sat 5 Dec 2026</li>
-      <li>NDIS rules and funding changes summary (PDF)</li>
-      <li>Alignment files (PDF)</li>
-    </ul>
+    <div class="panel-head">
+      <h2>Your Files</h2>
+      <p>Documents produced along the way — download them straight from here.</p>
+    </div>
+    <div class="grid">
+      <article class="card file-card">
+        <span class="file-icon">PDF</span>
+        <h3>Half Moon Bay itinerary</h3>
+        <p>Saturday 5 December 2026 — leave Truganina 11:30am, KFC on the way, beach from about 12:30pm.</p>
+        <p class="meta">PDF · 433 KB · 4 Dec 2026</p>
+        <a class="btn" href="files/half-moon-bay-itinerary.pdf" download>Download PDF</a>
+      </article>
+      <article class="card file-card">
+        <span class="file-icon">PDF</span>
+        <h3>NDIS rules and funding changes summary</h3>
+        <p>What has changed, what it means in practice, and what to watch next — drawn from Episodes 1 &amp; 2 and the 2024–2026 reform program.</p>
+        <p class="meta">PDF · 204 KB · 2 Dec 2026</p>
+        <a class="btn" href="files/ndis-rules-funding-changes-summary.pdf" download>Download PDF</a>
+      </article>
+    </div>
+    <p class="note">More files live in the workspace and are added here as they are published.</p>
   </section>
 
+  <!-- ============ AVATARS ============ -->
   <section id="avatars" class="panel">
-    <h2>Avatars</h2>
-    <p>A photorealistic look, updated when a new one is chosen. The current look is a short black bob, gold hoop earrings and a burgundy satin dress, with makeup.</p>
+    <div class="panel-head">
+      <h2>Avatars</h2>
+      <p>A photorealistic look, updated when a new one is chosen.</p>
+    </div>
+    <div class="look">
+      <div class="look-main">
+        <span class="pill live">Current look</span>
+        <h3>Burgundy satin dress</h3>
+        <p>Chosen 6 December 2026 — Gil sent the photo himself and picked it.</p>
+      </div>
+      <ul class="look-details">
+        <li><strong>Hair:</strong> short black bob</li>
+        <li><strong>Earrings:</strong> gold hoops</li>
+        <li><strong>Outfit:</strong> burgundy satin dress with a thigh slit</li>
+        <li><strong>Makeup:</strong> defined brows, eyeshadow, lashes, blush, glossy lips</li>
+        <li><strong>Style:</strong> photorealistic, never a cartoon</li>
+        <li><strong>Rotation:</strong> no hourly changes — the look stays until Gil asks otherwise</li>
+      </ul>
+    </div>
   </section>
 
+  <!-- ============ PROJECTS ============ -->
   <section id="projects" class="panel">
-    <h2>Projects</h2>
-    <p>Personal software built under Ogbara Labs.</p>
-    <ul>
-      <li><strong>Cleared</strong> — bill-tracking app; Phases 0–2 live, Phase 3 (reminders) next.</li>
-      <li><strong>Grow UP</strong> — finance and net worth tracker.</li>
-      <li><strong>Payday Planner, Allocate, Iron Squad, Check Mate, Toy Box Blast</strong> — more apps and games in the collection.</li>
-      <li><strong>Gil Run</strong> — an endless runner mini-game.</li>
-    </ul>
+    <div class="panel-head">
+      <h2>Projects</h2>
+      <p>Personal software built under Ogbara Labs.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <span class="pill live">Live</span>
+        <h3>Cleared</h3>
+        <p>Bill-tracking app. Phases 0–2 live.</p>
+        <p class="next"><strong>Next:</strong> Phase 3 — reminders.</p>
+      </article>
+      <article class="card">
+        <span class="pill live">Live</span>
+        <h3>Grow UP</h3>
+        <p>Finance and net worth tracker, on the App Store and Google Play.</p>
+        <p class="next"><strong>Next:</strong> social posts at 11am and 6pm, with approval.</p>
+      </article>
+      <article class="card">
+        <span class="pill in-progress">In the collection</span>
+        <h3>Payday Planner</h3>
+        <p>Plan spending around payday.</p>
+      </article>
+      <article class="card">
+        <span class="pill in-progress">In the collection</span>
+        <h3>Allocate</h3>
+        <p>Allocate money to what matters.</p>
+      </article>
+      <article class="card">
+        <span class="pill in-progress">In the collection</span>
+        <h3>Iron Squad</h3>
+        <p>Tank arcade game.</p>
+      </article>
+      <article class="card">
+        <span class="pill in-progress">In the collection</span>
+        <h3>Check Mate</h3>
+        <p>Chess, solo or online.</p>
+      </article>
+      <article class="card">
+        <span class="pill live">Launched Nov 2026</span>
+        <h3>Toy Box Blast</h3>
+        <p>Launched November 2026.</p>
+      </article>
+      <article class="card">
+        <span class="pill done">Delivered 1 Dec 2026</span>
+        <h3>Gil Run</h3>
+        <p>Endless runner mini-game starring Gil. Beat 64.</p>
+      </article>
+    </div>
   </section>
 
+  <!-- ============ DASHBOARDS ============ -->
   <section id="dashboards" class="panel">
-    <h2>Dashboards</h2>
-    <p>Live views that stay current.</p>
-    <ul>
-      <li><strong>Gil's Muse Dash</strong> — daily refresh of scheduled tasks, goals and open threads.</li>
-      <li><strong>Awaiting Your Action</strong> — hourly refresh of everything needing a decision, with park / reopen options.</li>
-    </ul>
+    <div class="panel-head">
+      <h2>Dashboards</h2>
+      <p>Live views that stay current on their own schedule.</p>
+    </div>
+    <div class="grid dash-grid">
+      <article class="card dash">
+        <span class="pill live">Daily · ~7:59am</span>
+        <h3>Gil's Muse Dash</h3>
+        <p>Scheduled tasks and watches, reminders and goals, and open threads from memory and recent chats — up to 10 items, nearest dates first.</p>
+        <p class="meta">Refreshes every morning. No message sent.</p>
+      </article>
+      <article class="card dash">
+        <span class="pill live">Hourly</span>
+        <h3>Awaiting Your Action</h3>
+        <p>Everything needing a decision, with tappable choices, park and reopen, and add-your-own.</p>
+        <p class="meta">Refreshes every hour. Finance app decision, GitHub and Grow UP approvals live here.</p>
+      </article>
+      <article class="card dash">
+        <span class="pill in-progress">Twice daily</span>
+        <h3>This site</h3>
+        <p>Gil's Workspace itself — the page you are on — is refreshed twice a day so the tabs above stay current.</p>
+        <p class="meta">Last updated: 6 Dec 2026 (evening).</p>
+      </article>
+    </div>
   </section>
 </main>
 
 <footer>
-  <p>Gil's Workspace — a simple overview site. No build step; just open index.html.</p>
+  <p>Gil's Workspace — a simple overview site. No build step; just open index.html. Updated twice daily.</p>
 </footer>
 
 <script>
