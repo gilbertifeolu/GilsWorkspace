@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gil's Workspace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Gil's Workspace</h1>
+  <p class="tagline">A clean overview of projects, podcasts, goals and files — all in one place.</p>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Workspace sections">
+  <button class="tab active" data-tab="goals" role="tab" aria-selected="true">Goals</button>
+  <button class="tab" data-tab="podcasts" role="tab" aria-selected="false">Podcasts</button>
+  <button class="tab" data-tab="files" role="tab" aria-selected="false">Your Files</button>
+  <button class="tab" data-tab="avatars" role="tab" aria-selected="false">Avatars</button>
+  <button class="tab" data-tab="projects" role="tab" aria-selected="false">Projects</button>
+  <button class="tab" data-tab="dashboards" role="tab" aria-selected="false">Dashboards</button>
+</nav>
+
+<main>
+  <section id="goals" class="panel active">
+    <h2>Goals</h2>
+    <p>Things in progress, with a clear next step for each.</p>
+    <ul>
+      <li><strong>Exploring places together</strong> — family-friendly outings around Melbourne, about every other weekend.</li>
+      <li><strong>NDIS Australia podcast</strong> — a weekly series, pitched for people who already work in the NDIS. A new episode lands on Tuesday mornings.</li>
+      <li><strong>Personal finance app</strong> — a standalone app for net worth, safe-to-spend and bills, awaiting a commissioning decision.</li>
+      <li><strong>GitHub connection</strong> — Muse connected to GitHub, with repository access verified.</li>
+      <li><strong>Awaiting-your-action dashboard</strong> — one place listing everything that needs a decision.</li>
+    </ul>
+  </section>
+
+  <section id="podcasts" class="panel">
+    <h2>Podcasts</h2>
+    <p>NDIS Australia — a private weekly series. Nothing is published without an explicit go-ahead.</p>
+    <ul>
+      <li><strong>Episode 1 — 1 Dec 2026:</strong> What Actually Makes a Support Reasonable and Necessary?</li>
+      <li><strong>Episode 2 — 2 Dec 2026:</strong> Supported Independent Living: What SIL Funding Really Pays For</li>
+      <li><strong>Episode 3 — 5 Dec 2026:</strong> Funding Periods: What Happens When the Money Runs Out First</li>
+      <li><strong>Episode 4 — due Tue 8 Dec 2026:</strong> next episode in the weekly Tuesday series.</li>
+    </ul>
+  </section>
+
+  <section id="files" class="panel">
+    <h2>Your Files</h2>
+    <p>Documents and itineraries produced along the way.</p>
+    <ul>
+      <li>Half Moon Bay itinerary — Sat 5 Dec 2026</li>
+      <li>NDIS rules and funding changes summary (PDF)</li>
+      <li>Alignment files (PDF)</li>
+    </ul>
+  </section>
+
+  <section id="avatars" class="panel">
+    <h2>Avatars</h2>
+    <p>A photorealistic look, updated when a new one is chosen. The current look is a short black bob, gold hoop earrings and a burgundy satin dress, with makeup.</p>
+  </section>
+
+  <section id="projects" class="panel">
+    <h2>Projects</h2>
+    <p>Personal software built under Ogbara Labs.</p>
+    <ul>
+      <li><strong>Cleared</strong> — bill-tracking app; Phases 0–2 live, Phase 3 (reminders) next.</li>
+      <li><strong>Grow UP</strong> — finance and net worth tracker.</li>
+      <li><strong>Payday Planner, Allocate, Iron Squad, Check Mate, Toy Box Blast</strong> — more apps and games in the collection.</li>
+      <li><strong>Gil Run</strong> — an endless runner mini-game.</li>
+    </ul>
+  </section>
+
+  <section id="dashboards" class="panel">
+    <h2>Dashboards</h2>
+    <p>Live views that stay current.</p>
+    <ul>
+      <li><strong>Gil's Muse Dash</strong> — daily refresh of scheduled tasks, goals and open threads.</li>
+      <li><strong>Awaiting Your Action</strong> — hourly refresh of everything needing a decision, with park / reopen options.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Gil's Workspace — a simple overview site. No build step; just open index.html.</p>
+</footer>
+
+<script>
+document.querySelectorAll('.tab').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    document.querySelectorAll('.tab').forEach(function (b) {
+      b.classList.remove('active'); b.setAttribute('aria-selected', 'false');
+    });
+    document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('active'); });
+    btn.classList.add('active'); btn.setAttribute('aria-selected', 'true');
+    document.getElementById(btn.dataset.tab).classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
